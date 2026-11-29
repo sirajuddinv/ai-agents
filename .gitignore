@@ -465,3 +465,5 @@ scripts/wa-chat-read/logs/*.json
 
 # Tracked exception: claude-session-logger engine (same layout, origin: claude)
 !claude-plugins/claude-session-logger/lib/
+.agents/skills/pdf/scripts/up
+.agents/skills/general/markdown-lint-workflow/scripts/up
